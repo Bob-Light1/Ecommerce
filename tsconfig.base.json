@@ -1,21 +1,37 @@
 {
   "compilerOptions": {
-    "composite": true,
-    "declarationMap": true,
-    "emitDeclarationOnly": true,
-    "importHelpers": true,
-    "isolatedModules": true,
+    /* =================== CORE =================== */
+    "target": "es2022",
     "lib": ["es2022"],
     "module": "nodenext",
     "moduleResolution": "nodenext",
-    "noEmitOnError": true,
+
+    /* ================= MONOREPO ================= */
+    "baseUrl": ".",
+    "paths": {
+      "@ecommerce/error-handler": ["packages/error-handler"],
+      "@ecommerce/error-handler/*": ["packages/error-handler/*"],
+    },
+
+    /* ================= QUALITY ================== */
+    "strict": true,
+    "noImplicitReturns": true,
     "noFallthroughCasesInSwitch": true,
     "noImplicitOverride": true,
-    "noImplicitReturns": true,
-    "noUnusedLocals": true,
+    "noUnusedLocals": false,
+    "isolatedModules": true,
+
+    /* ================= BUILD ==================== */
+    "composite": true,
+    "declaration": true,
+    "declarationMap": true,
+    "emitDeclarationOnly": false,
+    "sourceMap": true,
+    "importHelpers": true,
+    "noEmitOnError": true,
     "skipLibCheck": true,
-    "strict": true,
-    "target": "es2022",
+
+    /* ================= CUSTOM =================== */
     "customConditions": ["@ecommerce/source"]
   }
 }

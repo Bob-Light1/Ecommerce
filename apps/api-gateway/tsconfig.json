@@ -1,0 +1,9 @@
+{
+  "extends": "../tsconfig.base.json",
+  "files": [],
+  "include": [],
+  "references": [
+    { "path": "./api-gateway/tsconfig.app.json" },
+    { "path": "./auth-service/tsconfig.app.json" }
+  ]
+}

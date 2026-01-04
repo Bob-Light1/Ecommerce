@@ -1,5 +1,16 @@
 # Ecommerce
 
+
+
+ librairies installed :
+  -> npm i --save-dev @types/express-http-proxy
+  -> npm i --save-dev @types/cors 
+  -> npm i express-rate-limit
+  -> npm i --save-dev @types/swagger-ui-express
+  -> npm i --save-dev @types/morgan
+  -> npm i --save-dev @types/cookie-parser
+  -> npm i axios
+
 <a alt="Nx logo" href="https://nx.dev" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/nrwl/nx/master/images/nx-logo.png" width="45"></a>
 
 ✨ Your new, shiny [Nx workspace](https://nx.dev) is almost ready ✨.
